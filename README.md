@@ -1,146 +1,147 @@
 <p align="center">
-  <img src="assets/brand/icon.webp" width="88" alt="WristTale 应用图标">
+  <img src="assets/brand/icon.webp" width="88" alt="WristTale app icon">
 </p>
 
 <h1 align="center">WristTale</h1>
 
-<p align="center">把手机里的书，带到手腕上。</p>
+<p align="center">Bring your phone's book library to your wrist.</p>
 
 <p align="center">
-  <a href="https://wristtale.com/zh/apple-watch-reader" title="Apple Watch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/apple-dark.svg"><img src="assets/brands/apple.svg" height="24" alt="Apple Watch"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://wristtale.com/zh/garmin-txt-reader" title="Garmin 佳明"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/garmin-dark.svg"><img src="assets/brands/garmin.svg" height="18" alt="Garmin 佳明"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://wristtale.com/zh/blog/read-txt-books-on-amazfit-watch" title="华米 Amazfit / Zepp OS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/zepp-dark.svg"><img src="assets/brands/zepp.svg" height="14" alt="华米 Amazfit Zepp OS"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5" title="小米 Watch 5"><img src="assets/brands/xiaomi.png" height="24" alt="小米 Watch 5"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://wristtale.com/zh/android-watch-reader" title="OPPO Watch"><img src="assets/brands/oppo.png" height="15" alt="OPPO Watch"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://wristtale.com/zh/wear-os-reader" title="Wear OS"><img src="assets/brands/wearos.svg" height="24" alt="Wear OS"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://wristtale.com/zh/huawei-watch-reader" title="华为鸿蒙手表"><img src="assets/brands/huawei.svg" height="24" alt="华为鸿蒙手表"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://wristtale.com/zh/android-watch-reader" title="兼容安卓手表"><img src="assets/brands/android.svg" height="20" alt="兼容安卓手表"></a>
+  <a href="https://wristtale.com/en/apple-watch-reader" title="Apple Watch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/apple-dark.svg"><img src="assets/brands/apple.svg" height="24" alt="Apple Watch"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/garmin-txt-reader" title="Garmin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/garmin-dark.svg"><img src="assets/brands/garmin.svg" height="18" alt="Garmin"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/blog/read-txt-books-on-amazfit-watch" title="Amazfit / Zepp OS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/zepp-dark.svg"><img src="assets/brands/zepp.svg" height="14" alt="Amazfit Zepp OS"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5" title="Xiaomi Watch 5"><img src="assets/brands/xiaomi.png" height="24" alt="Xiaomi Watch 5"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/android-watch-reader" title="OPPO Watch"><img src="assets/brands/oppo.png" height="15" alt="OPPO Watch"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/wear-os-reader" title="Wear OS"><img src="assets/brands/wearos.svg" height="24" alt="Wear OS"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/huawei-watch-reader" title="HUAWEI HarmonyOS"><img src="assets/brands/huawei.svg" height="24" alt="HUAWEI HarmonyOS"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/android-watch-reader" title="Android Watches"><img src="assets/brands/android.svg" height="20" alt="Android Watches"></a>
 </p>
 
 <p align="center">
-  <a href="https://wristtale.com/zh">官网</a> ·
-  <a href="#支持手表与兼容表">兼容表</a> ·
-  <a href="#下载与安装">下载与安装</a> ·
-  <a href="#真机实拍与应用截图">真机实拍</a> ·
-  <a href="https://wristtale.com/zh/guide">使用指南</a> ·
-  <a href="README.en.md">English</a>
+  <a href="https://wristtale.com/en">Website</a> ·
+  <a href="#supported-watches-and-compatibility">Compatibility</a> ·
+  <a href="#download-and-install">Download</a> ·
+  <a href="#real-device-demos-and-screenshots">Real-Device Demos</a> ·
+  <a href="https://wristtale.com/en/guide">Guide</a> ·
+  <a href="README.zh-CN.md">简体中文</a>
 </p>
 
 <p align="center">
-  <img src="assets/showcase/hero-four-watches-zh.webp" width="760" alt="WristTale 多品牌手表离线阅读真机展示：Garmin、国行小米 Watch 5、华为 WATCH 5、Apple Watch">
+  <img src="assets/showcase/hero-four-watches-en.webp" width="760" alt="WristTale offline reading on four smartwatches: Garmin, Xiaomi Watch 5, HUAWEI WATCH 5, and Apple Watch">
 </p>
 
-WristTale 是一款跨平台的智能手表离线电子书阅读器。在手机上本机直接导入 **EPUB（无 DRM）、Kindle（MOBI/AZW/AZW3）、文本型 PDF、Word（DOCX）、FB2、HTML、TXT 与 Markdown** 等 8 类格式（鸿蒙端支持 TXT），自动识别并预览章节，再发送到兼容的 **Apple Watch、Garmin 手表与 Edge 码表、华米（Amazfit / Zepp OS）、Wear OS、国行小米 Watch 5（澎湃 OS）与 OPPO Watch 等无 Google Play 的兼容安卓手表，以及华为鸿蒙手表**。书籍确认保存到手表后，即可全程离线阅读。
+WristTale is a multi-platform offline e-book reader for smartwatches. Import **DRM-free EPUB, Kindle (MOBI/AZW/AZW3), text-layer PDF, Word (DOCX), FB2, HTML, TXT, and Markdown** directly on iPhone (1.1.9+) and Android (Google Play 1.1.15+ / Xiaomi, OPPO, vivo, HONOR App Stores & China APK; TXT on HarmonyOS), preview and select chapters, then transfer them to compatible **Apple Watch, Garmin watches and Edge bike computers, Amazfit (Zepp OS), Wear OS, locally installed Android watches without Google Play Services (tested on China-market Xiaomi Watch 5 running Xiaomi HyperOS; compatible with open Android 11+ watches such as OPPO Watch), and Huawei HarmonyOS smartwatches**. Once saved on the watch, books are available completely offline.
 
-## 特色
+## Features
 
-- **一个手机书库，多品牌手表**：同一本书可按需发送到不同平台的兼容手表。
-- **本机直导 8 大类格式**：iPhone（1.1.9+）与安卓端直接导入无 DRM 的 EPUB、Kindle（MOBI/AZW/AZW3）、文本型 PDF、Word（DOCX）、FB2、HTML、TXT 与 Markdown，还支持电脑浏览器 Wi-Fi 传书。
-- **先整理，再发送**：自动识别章节、支持正文预览与选章，方便处理长篇小说与学习资料。
-- **保存后全程离线阅读**：确认保存到手表后不依赖手机与网络，支持目录跳转、字号主题、自动翻页与本地续读。
-- **针对特色硬件优化**：支持 Garmin Edge 横竖屏阅读、Instinct 3 Solar 圆窗显示优先模式，以及 Apple Watch 灵动岛传输实时活动。
+- **One phone library, multiple watch brands**: send the same book separately to different supported watches.
+- **Direct 8-format import**: import DRM-free EPUB, Kindle (MOBI/AZW/AZW3), text-layer PDF, Word (DOCX), FB2, HTML, TXT, and Markdown locally on iPhone (1.1.9+) and Android, plus computer-to-phone browser Wi-Fi transfer.
+- **Prepare before sending**: detect chapters, preview text, and pick exact chapters to transfer.
+- **True offline reading**: once the watch confirms saving, navigate chapters, adjust font/themes, auto-page, and resume reading offline.
+- **Hardware-tailored layouts**: landscape/portrait reading on Garmin Edge, circular-window layouts on Instinct 3 Solar, and Live Activities on iPhone.
 
-## 支持手表与兼容表
+## Supported watches and compatibility
 
-完整逐型号清单见官网 [设备兼容表](https://wristtale.com/zh/compatibility)。
+See the full model-by-model list on the official [Device Compatibility Table](https://wristtale.com/en/compatibility).
 
-| 手表平台 | 已实测 / 适用范围 | 是否需要 Google Play | 手机端与传书方式 | 详细教程 |
+| Watch platform | Tested devices & scope | Google Play required? | Phone app & transfer route | Guide |
 | --- | --- | --- | --- | --- |
-| **国产安卓全智能手表（本地安装）** | **已实测国行小米 Watch 5（M2501W1，小米澎湃 OS / Xiaomi HyperOS，Android 14）**；同样面向 OPPO Watch 等支持 Android 11+ 与系统无线调试的兼容安卓手表 | **不需要（无 GMS 可用）** | 小米 / OPPO / vivo 应用商店版、官网国内 APK（Android 12+）或 iPhone 版；手机引导无线安装（无需电脑），日常本地蓝牙 / Wi-Fi 传书 | [安卓手表阅读器](https://wristtale.com/zh/android-watch-reader) · [小米 Watch 5 实测教程](https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5) |
-| **Wear OS 手表（Google Play 版）** | 支持 Google Play 的 Wear OS 手表（已上线；Galaxy Watch / Pixel Watch 待逐型号实测） | 需要（手机与手表两端均需可用） | 配对的 Android 手机（Google Play 版）系统配对传书 | [Wear OS 指南](https://wristtale.com/zh/wear-os-reader) |
-| **Apple Watch** | watchOS 10+ 基础阅读，watchOS 11+ 自动滚动（已实测 Series 7） | 不适用 | 配对的 iPhone（App Store 同包提供），蓝牙 / 6 位码网络传书 | [Apple Watch 指南](https://wristtale.com/zh/apple-watch-reader) |
-| **Garmin 佳明手表 / Edge 码表** | Connect IQ 兼容设备（已实测 Forerunner 255 / 570 / 965 / 970、Venu X1、Instinct 3 Solar、Edge 等） | 不需要 | iPhone / Android（经 Garmin Connect Mobile 或网络中继）；鸿蒙手机使用专用配套版 | [Garmin TXT 阅读器](https://wristtale.com/zh/garmin-txt-reader) |
-| **华米 Amazfit（Zepp OS）** | Zepp OS 3.7+（已实测 Amazfit Balance 一代、T-Rex 3 Pro） | 不需要 | iPhone / Android（国内商店版或 APK），Zepp 应用商店安装，4 位码直连 Wi-Fi / 蓝牙传书 | [华米手表实测教程](https://wristtale.com/zh/blog/read-txt-books-on-amazfit-watch) |
-| **华为鸿蒙手表** | HarmonyOS 5.0+（已实测华为 WATCH 5；运动表 GT 5 轻量版已提交应用市场审核） | 不需要 | 鸿蒙手机（AppGallery），系统配对传书 | [华为手表阅读器](https://wristtale.com/zh/huawei-watch-reader) |
+| **Android watches (local install, no GMS)** | **Physically tested on China-market Xiaomi Watch 5 (`M2501W1`, Xiaomi HyperOS / Android 14)**; also supports other open Android 11+ smartwatches with wireless debugging (e.g., compatible OPPO Watch models) | **No (works without GMS)** | Xiaomi / OPPO / vivo / HONOR App Store edition, China APK (Android 12+), or compatible iPhone build; phone-guided wireless install (no computer), local Bluetooth / Wi-Fi transfer | [Android watch guide](https://wristtale.com/en/android-watch-reader) · [Xiaomi Watch 5 walkthrough (ZH)](https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5) |
+| **Wear OS (Google Play edition)** | Wear OS watches listed as compatible in Google Play (now live; Galaxy Watch & Pixel Watch await model-specific hands-on tests) | Yes (required on both phone and watch) | Paired Android phone (Google Play edition) system transfer | [Wear OS guide](https://wristtale.com/en/wear-os-reader) |
+| **Apple Watch** | watchOS 10+ basic reading, watchOS 11+ auto-scroll (tested on Series 7) | N/A | Paired iPhone (bundled in App Store build), Bluetooth or 6-digit network transfer | [Apple Watch guide](https://wristtale.com/en/apple-watch-reader) |
+| **Garmin watches / Edge bike computers** | Compatible Connect IQ models (tested on Forerunner 255 / 570 / 965 / 970, Venu X1, Instinct 3 Solar, Edge) | No | iPhone / Android via Garmin Connect Mobile or network relay; HarmonyOS phone via dedicated companion | [Garmin TXT reader](https://wristtale.com/en/garmin-txt-reader) |
+| **Amazfit (Zepp OS)** | Zepp OS 3.7+ (tested on Amazfit Balance 1st gen, T-Rex 3 Pro) | No | iPhone / Android (China store or APK), Zepp App Store watch app, 4-digit local Wi-Fi / Bluetooth transfer | [Amazfit guide](https://wristtale.com/en/blog/read-txt-books-on-amazfit-watch) |
+| **Huawei HarmonyOS smartwatches** | HarmonyOS 5.0+ (tested on HUAWEI WATCH 5; GT 5 sport watch edition pending AppGallery review) | No | HarmonyOS phone (AppGallery), system-paired transfer | [Huawei watch guide](https://wristtale.com/en/huawei-watch-reader) |
 
-> **小米与国产安卓手表特别说明**：国行小米 Watch 5（M2501W1，澎湃 OS / 无 GMS）**已真机实测可用**，走的是无需 Google Play 服务的“安卓手表本地安装”路线，与需要 Google Play 的 Wear OS 商店版相互独立；安装完成后可关闭开发者选项与无线调试。本路线仅适用于运行开放 Android 11+ 系统的全智能手表，不适用于 REDMI Watch 5、小米 Watch S 系列、vivo 蓝河系统手表及小米手环。
+> **Important note on Xiaomi Watch 5 & China-market Android watches:** The China-market **Xiaomi Watch 5 (`M2501W1`, Xiaomi HyperOS, no Google Play Services)** is **officially supported and physically tested**. It uses WristTale's standalone **local-installation route**, which does not require Google Play Services and is independent from the Wear OS Google Play edition. Wireless debugging can be disabled right after installation. This route applies to open Android 11+ smartwatches (such as compatible OPPO Watch models) and does not apply to REDMI Watch 5, Xiaomi Watch S series, vivo BlueOS watches, or Xiaomi bands.
 
-## 下载与安装
+## Download and install
 
-中国大陆安卓手机用户现已可直接在**小米应用商店、OPPO 软件商店、vivo 应用商店**搜索 `WristTale` 官方下载（包名 `com.niulasong.wristtale`，详见[国内安卓应用商店下载指南](https://wristtale.com/zh/blog/wristtale-xiaomi-oppo-vivo-app-store-download)）。
+In mainland China, Android users can now search **`WristTale`** directly on the **Xiaomi App Store**, **OPPO Software Store**, **vivo App Store**, and **HONOR App Market** (package `com.niulasong.wristtale`).
 
-| 平台 / 商店 | 官方下载入口 | 说明 |
+| Platform / Store | Official link | Notes |
 | --- | --- | --- |
-| <img src="assets/brands/xiaomi.png" height="16" alt="小米"> **小米应用商店** | [小米应用商店详情页](https://app.mi.com/details?id=com.niulasong.wristtale) | 小米 / Redmi 手机搜索 `WristTale` 下载（国内完整版，支持佳明、华米、兼容安卓手表本地安装）。 |
-| <img src="assets/brands/oppo.png" height="13" alt="OPPO"> **OPPO 软件商店** | 在 OPPO / 一加 / 真我「软件商店」搜索 `WristTale` | 国内完整版，支持佳明、华米与兼容安卓手表本地安装。 |
-| <img src="assets/brands/vivo.png" height="14" alt="vivo"> **vivo 应用商店** | 在 vivo / iQOO「应用商店」搜索 `WristTale` | 国内完整版，支持佳明、华米与兼容安卓手表本地安装。 |
-| <img src="assets/brands/android.svg" height="14" alt="Android"> **官网国内版 APK** | [官方直链 APK](https://li2niu.com/wristtale) · [中文下载页](https://wristtale.com/zh/download) | 任意 Android 手机通用，直链下载无需网盘或提取码。 |
-| <img src="assets/brands/google.png" height="16" alt="Google Play"> **Google Play** | [Google Play 商店](https://play.google.com/store/apps/details?id=com.niulasong.wristtale) | 海外安卓手机及 Wear OS 商店版（手机与手表均从 Play 安装）。 |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/apple-dark.svg"><img src="assets/brands/apple.svg" height="16" alt="Apple"></picture> **iPhone / Apple Watch** | [中国区 App Store](https://apps.apple.com/cn/app/wristtale-ereader-for-watches/id6758138941) · [全球 App Store](https://apps.apple.com/us/app/wristtale-ereader-for-watches/id6758138941) | Apple Watch App 随 iPhone 版提供；同时支持向佳明、华米及兼容本地安装手表传书。 |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/garmin-dark.svg"><img src="assets/brands/garmin.svg" height="12" alt="Garmin"></picture> **Garmin 手表 / Edge** | [中国区 Connect IQ](https://apps.garmin.cn/apps/46b0b8a9-15c2-49a4-83ac-51f9e694111d) · [全球 Connect IQ](https://apps.garmin.com/apps/46b0b8a9-15c2-49a4-83ac-51f9e694111d) | 安装设备端 WristTale，并在手机上通过 Garmin Connect 完成配对。 |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/zepp-dark.svg"><img src="assets/brands/zepp.svg" height="11" alt="Zepp"></picture> **华米 Amazfit 手表** | Zepp 应用商店搜索 `WristTale` | 安装手表端后，在手机端通过四位配对码经 Wi-Fi 或蓝牙传书。 |
-| <img src="assets/brands/huawei.svg" height="15" alt="华为"> **华为鸿蒙手机 / 手表** | [华为应用市场 AppGallery](https://appgallery.huawei.com/appdetail?id=com.niulasong.wristtale&channelId=SHARE&source=appshare) | 支持 HarmonyOS 5.0+ 原生鸿蒙手表（已实测华为 WATCH 5）。 |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/apple-dark.svg"><img src="assets/brands/apple.svg" height="16" alt="Apple"></picture> **iPhone / Apple Watch** | [App Store](https://apps.apple.com/us/app/wristtale-ereader-for-watches/id6758138941) · [China App Store](https://apps.apple.com/cn/app/wristtale-ereader-for-watches/id6758138941) | Bundles the Apple Watch app and supports syncing to Garmin, Amazfit, and compatible local-install watches. |
+| <img src="assets/brands/google.png" height="16" alt="Google Play"> **Google Play** | [Google Play](https://play.google.com/store/apps/details?id=com.niulasong.wristtale) | Global Android companion and Google Play Wear OS watch edition. |
+| <img src="assets/brands/xiaomi.png" height="16" alt="Xiaomi"> **Xiaomi App Store (CN)** | [Xiaomi App Store listing](https://app.mi.com/details?id=com.niulasong.wristtale) | Official mainland China edition for Xiaomi / Redmi phones (supports Garmin, Amazfit, and no-GMS Android watches). |
+| <img src="assets/brands/oppo.png" height="13" alt="OPPO"> **OPPO Software Store (CN)** | Search `WristTale` in OPPO / OnePlus / realme App Market | Official mainland China edition (supports Garmin, Amazfit, and no-GMS Android watches). |
+| <img src="assets/brands/vivo.png" height="14" alt="vivo"> **vivo App Store (CN)** | Search `WristTale` in vivo / iQOO App Store | Official mainland China edition (supports Garmin, Amazfit, and no-GMS Android watches). |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/honor-dark.png"><img src="assets/brands/honor.png" height="12" alt="HONOR"></picture> **HONOR App Market (CN)** | Search `WristTale` in HONOR App Market | Official mainland China edition for HONOR phones (supports Garmin, Amazfit, and no-GMS Android watches). |
+| <img src="assets/brands/android.svg" height="14" alt="Android"> **Direct China APK** | [Official APK](https://li2niu.com/wristtale) · [China download page](https://wristtale.com/zh/download) | Direct download for any Android phone in mainland China. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/garmin-dark.svg"><img src="assets/brands/garmin.svg" height="12" alt="Garmin"></picture> **Garmin / Edge** | [Connect IQ](https://apps.garmin.com/apps/46b0b8a9-15c2-49a4-83ac-51f9e694111d) · [China Connect IQ](https://apps.garmin.cn/apps/46b0b8a9-15c2-49a4-83ac-51f9e694111d) | Install WristTale on the Garmin device and pair via Garmin Connect Mobile. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/zepp-dark.svg"><img src="assets/brands/zepp.svg" height="11" alt="Zepp"></picture> **Amazfit (Zepp OS)** | Search `WristTale` in Zepp App Store | Install on the watch and pair with a 4-digit code from the phone app. |
+| <img src="assets/brands/huawei.svg" height="15" alt="Huawei"> **Huawei HarmonyOS** | [Huawei AppGallery](https://appgallery.huawei.com/appdetail?id=com.niulasong.wristtale&channelId=SHARE&source=appshare) | Native HarmonyOS 5.0+ edition (tested on HUAWEI WATCH 5). |
 
-## 真机实拍与应用截图
+## Real-device demos and screenshots
 
-下面展示各平台的真实运行拍照与界面截图（部分图片带有设备外壳）。**点击任意图片可查看原图。**
+Real hardware photos and actual app screens across every supported watch ecosystem. **Click any image to open the full version.**
 
-### 手机端与电脑浏览器 Wi-Fi 传书
+### Phone companion & computer browser Wi-Fi import
 
-在手机导入多格式电子书、管理书库、选章发送，也支持电脑浏览器同局域网免数据线传书。
+Manage multi-format books, choose target watches, pick chapters, or drop files from a computer browser over local Wi-Fi.
 
-| 手机书库 | 选择设备 | 发送章节 | 电脑浏览器 Wi-Fi 传书 |
+| Phone library | Device picker | Chapter transfer | Browser Wi-Fi transfer |
 | :---: | :---: | :---: | :---: |
-| [<img src="assets/phone/library.webp" width="190" alt="WristTale iPhone 书库截图">](assets/phone/library.webp) | [<img src="assets/phone/devices.webp" width="190" alt="WristTale iPhone 设备选择截图">](assets/phone/devices.webp) | [<img src="assets/phone/transfer.webp" width="190" alt="WristTale iPhone 章节发送截图">](assets/phone/transfer.webp) | [<img src="assets/wifi-import/zh-overview.png" width="240" alt="WristTale 电脑浏览器 Wi-Fi 传书界面">](assets/wifi-import/zh-overview.png) |
+| [<img src="assets/phone/library.webp" width="190" alt="WristTale iPhone library">](assets/phone/library.webp) | [<img src="assets/phone/devices.webp" width="190" alt="WristTale iPhone device picker">](assets/phone/devices.webp) | [<img src="assets/phone/transfer.webp" width="190" alt="WristTale iPhone chapter transfer">](assets/phone/transfer.webp) | [<img src="assets/wifi-import/en-overview.png" width="240" alt="WristTale browser Wi-Fi book transfer">](assets/wifi-import/en-overview.png) |
 
-### 小米 Watch 5（澎湃 OS / 无 Google Play）与安卓手表实机界面
+### Xiaomi Watch 5 (Xiaomi HyperOS, no GMS) & Android watches
 
-以下为国行小米 Watch 5（M2501W1，澎湃 OS，无需 Google Play 服务）的真实阅读与收书界面。完整安装与传书步骤见[小米 Watch 5 实测教程](https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5)。
+Actual reader screens recorded on the China-market Xiaomi Watch 5 (`M2501W1`, Xiaomi HyperOS, no Google Play Services). See the [Android watch installation guide](https://wristtale.com/en/android-watch-reader) or [Xiaomi Watch 5 walkthrough (ZH)](https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5).
 
-| 书库 | 章节目录 | 正文阅读 |
+| Library | Chapters | Reading |
 | :---: | :---: | :---: |
-| [<img src="assets/android-watch/library.webp" width="240" alt="小米 Watch 5 WristTale 书库截图">](assets/android-watch/library.webp) | [<img src="assets/android-watch/chapters.webp" width="240" alt="小米 Watch 5 WristTale 章节目录截图">](assets/android-watch/chapters.webp) | [<img src="assets/android-watch/reading.webp" width="240" alt="小米 Watch 5 WristTale 正文阅读截图">](assets/android-watch/reading.webp) |
+| [<img src="assets/android-watch/library.webp" width="240" alt="Xiaomi Watch 5 WristTale library">](assets/android-watch/library.webp) | [<img src="assets/android-watch/chapters.webp" width="240" alt="Xiaomi Watch 5 WristTale chapters">](assets/android-watch/chapters.webp) | [<img src="assets/android-watch/reading.webp" width="240" alt="Xiaomi Watch 5 WristTale reading">](assets/android-watch/reading.webp) |
 
-| 大字号模式 | 暖色护眼主题 | 无线收书页面 |
+| Larger text | Warm theme | Wireless receive screen |
 | :---: | :---: | :---: |
-| [<img src="assets/android-watch/large-text.webp" width="240" alt="小米 Watch 5 WristTale 大字号截图">](assets/android-watch/large-text.webp) | [<img src="assets/android-watch/theme.webp" width="240" alt="小米 Watch 5 WristTale 暖色阅读主题截图">](assets/android-watch/theme.webp) | [<img src="assets/android-watch/receive.webp" width="240" alt="小米 Watch 5 WristTale 无线收书等待界面">](assets/android-watch/receive.webp) |
+| [<img src="assets/android-watch/large-text.webp" width="240" alt="Xiaomi Watch 5 WristTale larger text">](assets/android-watch/large-text.webp) | [<img src="assets/android-watch/theme.webp" width="240" alt="Xiaomi Watch 5 WristTale warm reading theme">](assets/android-watch/theme.webp) | [<img src="assets/android-watch/receive.webp" width="240" alt="Xiaomi Watch 5 WristTale receive books screen">](assets/android-watch/receive.webp) |
 
-### Apple Watch 真机实拍与界面
+### Apple Watch real hardware & interface
 
-支持离线阅读、目录逐章进度、书签、自动滚动与灵动岛传输进度。
+Offline reading, per-chapter progress, bookmarks, auto-scroll, and Live Activities transfer tracking.
 
-| Series 7 真机实拍 | 离线阅读 | 目录与进度 | 阅读设置 |
+| Series 7 hardware photo | Offline reading | Contents & progress | Text settings |
 | :---: | :---: | :---: | :---: |
-| [<img src="assets/apple-watch/series-7-real.webp" width="200" alt="Apple Watch Series 7 真机阅读实拍">](assets/apple-watch/series-7-real.webp) | [<img src="assets/apple-watch/reading.webp" width="180" alt="WristTale Apple Watch 离线阅读截图">](assets/apple-watch/reading.webp) | [<img src="assets/apple-watch/chapters.webp" width="180" alt="WristTale Apple Watch 目录与章节进度截图">](assets/apple-watch/chapters.webp) | [<img src="assets/apple-watch/settings.webp" width="180" alt="WristTale Apple Watch 字号与行间距设置截图">](assets/apple-watch/settings.webp) |
+| [<img src="assets/apple-watch/series-7-real.webp" width="200" alt="Apple Watch Series 7 real hardware reading photo">](assets/apple-watch/series-7-real.webp) | [<img src="assets/apple-watch/reading.webp" width="180" alt="WristTale offline reading on Apple Watch">](assets/apple-watch/reading.webp) | [<img src="assets/apple-watch/chapters.webp" width="180" alt="WristTale Apple Watch chapter progress">](assets/apple-watch/chapters.webp) | [<img src="assets/apple-watch/settings.webp" width="180" alt="WristTale Apple Watch text settings">](assets/apple-watch/settings.webp) |
 
-### 华米 Amazfit（Zepp OS）真机实拍
+### Amazfit (Zepp OS) real hardware demos
 
-已在 **Amazfit Balance 一代**与 **Amazfit T-Rex 3 Pro（48 mm）** 实测，支持四位码配对、Wi-Fi/蓝牙传书、书库与自动翻页。
+Tested on **Amazfit Balance (1st gen)** and **Amazfit T-Rex 3 Pro (48 mm)** with 4-digit pairing, Wi-Fi/BLE transfer, and per-book progress.
 
-| Amazfit Balance 中文实拍 | Amazfit T-Rex 3 Pro 中文实拍 | 手表书库 | 英文阅读与进度 |
+| Amazfit Balance (EN) | Amazfit T-Rex 3 Pro (EN handheld) | Watch library | Reading progress |
 | :---: | :---: | :---: | :---: |
-| [<img src="assets/amazfit/balance-zh.webp" width="220" alt="华米 Amazfit Balance 中文阅读实拍">](assets/amazfit/balance-zh.webp) | [<img src="assets/amazfit/trex-3-pro-zh.webp" width="190" alt="华米 Amazfit T-Rex 3 Pro 中文手持真机实拍">](assets/amazfit/trex-3-pro-zh.webp) | [<img src="assets/amazfit/balance-library.webp" width="180" alt="华米手表 WristTale 书库界面">](assets/amazfit/balance-library.webp) | [<img src="assets/amazfit/balance-progress-en.webp" width="180" alt="华米手表阅读进度界面">](assets/amazfit/balance-progress-en.webp) |
+| [<img src="assets/amazfit/balance-en.webp" width="220" alt="Amazfit Balance real hardware reading photo">](assets/amazfit/balance-en.webp) | [<img src="assets/amazfit/trex-3-pro-en.webp" width="195" alt="Amazfit T-Rex 3 Pro real handheld English reading photo">](assets/amazfit/trex-3-pro-en.webp) | [<img src="assets/amazfit/balance-library.webp" width="180" alt="Amazfit watch library in WristTale">](assets/amazfit/balance-library.webp) | [<img src="assets/amazfit/balance-progress-en.webp" width="180" alt="Amazfit reading progress screen">](assets/amazfit/balance-progress-en.webp) |
 
-### 华为鸿蒙手表真机实拍
+### Huawei HarmonyOS watches real hardware demos
 
-原生鸿蒙版已支持 **HarmonyOS 5.0+（实测华为 WATCH 5）**；华为运动手表（WATCH GT 5 等）轻量版已完成实机验证并提交 AppGallery 上架审核。
+Native HarmonyOS 5.0+ edition tested on **HUAWEI WATCH 5**; lightweight sport-watch edition (tested on **WATCH GT 5**) is pending AppGallery approval.
 
-| 华为 WATCH 5 中文实拍 | 华为 WATCH 5 英文实拍 | 华为 WATCH GT 5 实机预览（审核中） | GT 5 正文阅读预览 |
+| HUAWEI WATCH 5 (EN) | HUAWEI WATCH 5 (ZH) | HUAWEI WATCH GT 5 preview (in review) | GT 5 reading screen |
 | :---: | :---: | :---: | :---: |
-| [<img src="assets/huawei/watch-5-zh.webp" width="210" alt="华为 WATCH 5 鸿蒙版中文阅读实拍">](assets/huawei/watch-5-zh.webp) | [<img src="assets/huawei/watch-5-en.webp" width="210" alt="华为 WATCH 5 鸿蒙版英文阅读实拍">](assets/huawei/watch-5-en.webp) | [<img src="assets/huawei/watch-gt5-hero.webp" width="210" alt="华为 WATCH GT 5 阅读预览">](assets/huawei/watch-gt5-hero.webp) | [<img src="assets/huawei/watch-gt5-reading.webp" width="180" alt="华为 WATCH GT 5 正文界面">](assets/huawei/watch-gt5-reading.webp) |
+| [<img src="assets/huawei/watch-5-en.webp" width="210" alt="HUAWEI WATCH 5 English reading photo">](assets/huawei/watch-5-en.webp) | [<img src="assets/huawei/watch-5-zh.webp" width="210" alt="HUAWEI WATCH 5 Chinese reading photo">](assets/huawei/watch-5-zh.webp) | [<img src="assets/huawei/watch-gt5-hero.webp" width="210" alt="HUAWEI WATCH GT 5 reading preview">](assets/huawei/watch-gt5-hero.webp) | [<img src="assets/huawei/watch-gt5-reading.webp" width="180" alt="HUAWEI WATCH GT 5 reading UI">](assets/huawei/watch-gt5-reading.webp) |
 
-### Garmin 佳明手表与 Edge 码表真机实拍
+### Garmin watches & Edge bike computers real hardware demos
 
-覆盖圆屏、方屏、半反屏（MIP）、AMOLED、Instinct 3 Solar 圆窗机型与 Edge 码表横竖屏。
+Round MIP & AMOLED displays, rectangular Venu X1, Instinct 3 Solar circular window layouts, and Edge bike computer portrait/landscape modes.
 
-| Forerunner 570 戴腕实拍 | Forerunner 255 实拍 | Forerunner 965 实拍 | Venu X1 方屏实拍 |
+| Forerunner 570 (on wrist) | Forerunner 255 | Forerunner 965 | Venu X1 |
 | :---: | :---: | :---: | :---: |
-| [<img src="assets/garmin/forerunner-570.webp" width="195" alt="Garmin Forerunner 570 中文戴腕阅读实拍">](assets/garmin/forerunner-570.webp) | [<img src="assets/garmin/forerunner-255.webp" width="195" alt="Garmin Forerunner 255 真机阅读实拍">](assets/garmin/forerunner-255.webp) | [<img src="assets/garmin/forerunner-965.webp" width="195" alt="Garmin Forerunner 965 真机阅读实拍">](assets/garmin/forerunner-965.webp) | [<img src="assets/garmin/venu-x1.webp" width="195" alt="Garmin Venu X1 方屏真机阅读实拍">](assets/garmin/venu-x1.webp) |
+| [<img src="assets/garmin/forerunner-570.webp" width="195" alt="Garmin Forerunner 570 real wrist reading photo">](assets/garmin/forerunner-570.webp) | [<img src="assets/garmin/forerunner-255.webp" width="195" alt="Garmin Forerunner 255 real reading photo">](assets/garmin/forerunner-255.webp) | [<img src="assets/garmin/forerunner-965.webp" width="195" alt="Garmin Forerunner 965 real reading photo">](assets/garmin/forerunner-965.webp) | [<img src="assets/garmin/venu-x1.webp" width="195" alt="Garmin Venu X1 real reading photo">](assets/garmin/venu-x1.webp) |
 
-**Instinct 3 Solar 圆窗适配**（支持“更多文本”与“清晰展示”两种显示模式）：
+**Instinct 3 Solar circular window layout** (More text vs. Clear display):
 
-[<img src="assets/garmin/instinct3-solar.webp" width="680" alt="WristTale Instinct 3 Solar 更多文本与清晰展示模式对比">](assets/garmin/instinct3-solar.webp)
+[<img src="assets/garmin/instinct3-solar.webp" width="680" alt="WristTale Instinct 3 Solar display-priority comparison">](assets/garmin/instinct3-solar.webp)
 
-**Garmin Edge 码表**（支持竖屏阅读及向左/向右横屏阅读）：
+**Garmin Edge bike computers** (portrait and left/right landscape reading):
 
-| 竖屏阅读 | 横屏阅读 |
+| Portrait | Landscape |
 | :---: | :---: |
-| [<img src="assets/edge/portrait.webp" width="260" alt="WristTale Garmin Edge 竖屏阅读截图">](assets/edge/portrait.webp) | [<img src="assets/edge/landscape.webp" width="260" alt="WristTale Garmin Edge 横屏阅读截图">](assets/edge/landscape.webp) |
+| [<img src="assets/edge/portrait.webp" width="260" alt="WristTale portrait reading on Garmin Edge">](assets/edge/portrait.webp) | [<img src="assets/edge/landscape.webp" width="260" alt="WristTale landscape reading on Garmin Edge">](assets/edge/landscape.webp) |
 
-## 了解更多
+## More
 
-[官网](https://wristtale.com/zh) · [设备兼容表](https://wristtale.com/zh/compatibility) · [国内商店下载指南](https://wristtale.com/zh/blog/wristtale-xiaomi-oppo-vivo-app-store-download) · [使用指南](https://wristtale.com/zh/guide) · [更新日志](https://wristtale.com/zh/changelog) · [支持与反馈](https://wristtale.com/zh/support)
+[Website](https://wristtale.com/en) · [Compatibility](https://wristtale.com/en/compatibility) · [Guide](https://wristtale.com/en/guide) · [Changelog](https://wristtale.com/en/changelog) · [Support](https://wristtale.com/en/support)
 
-联系：<support@wristtale.com>
+Contact: <support@wristtale.com>
 
-WristTale 为非开源应用。本仓库用于产品介绍、多平台真机实拍展示与提供官方下载安装入口。
+WristTale is a closed-source application. This repository provides the product overview, real-device demos, and official download links.
