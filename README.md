@@ -7,22 +7,22 @@
 <p align="center">Bring your phone's book library to your wrist.</p>
 
 <p align="center">
-  <a href="https://wristtale.com/en/apple-watch-reader" title="Apple Watch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/apple-dark.svg"><img src="assets/brands/apple.svg" height="24" alt="Apple Watch"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://wristtale.com/en/garmin-txt-reader" title="Garmin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/garmin-dark.svg"><img src="assets/brands/garmin.svg" height="18" alt="Garmin"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://wristtale.com/en/blog/read-txt-books-on-amazfit-watch" title="Amazfit / Zepp OS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/zepp-dark.svg"><img src="assets/brands/zepp.svg" height="14" alt="Amazfit Zepp OS"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5" title="Xiaomi Watch 5"><img src="assets/brands/xiaomi.png" height="24" alt="Xiaomi Watch 5"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://wristtale.com/en/android-watch-reader" title="OPPO Watch"><img src="assets/brands/oppo.png" height="15" alt="OPPO Watch"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://wristtale.com/en/wear-os-reader" title="Wear OS"><img src="assets/brands/wearos.svg" height="24" alt="Wear OS"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://wristtale.com/en/huawei-watch-reader" title="HUAWEI HarmonyOS"><img src="assets/brands/huawei.svg" height="24" alt="HUAWEI HarmonyOS"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://wristtale.com/en/android-watch-reader" title="Android Watches"><img src="assets/brands/android.svg" height="20" alt="Android Watches"></a>
+  <a href="https://wristtale.com/en/apple-watch-reader?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=wristtale_repo&amp;utm_content=en_brand_strip" title="Apple Watch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/apple-dark.svg"><img src="assets/brands/apple.svg" height="24" alt="Apple Watch"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/garmin-txt-reader?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=wristtale_repo&amp;utm_content=en_brand_strip" title="Garmin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/garmin-dark.svg"><img src="assets/brands/garmin.svg" height="18" alt="Garmin"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/blog/read-txt-books-on-amazfit-watch?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=wristtale_repo&amp;utm_content=en_brand_strip" title="Amazfit / Zepp OS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/zepp-dark.svg"><img src="assets/brands/zepp.svg" height="14" alt="Amazfit Zepp OS"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=wristtale_repo&amp;utm_content=en_brand_strip" title="Xiaomi Watch 5"><img src="assets/brands/xiaomi.png" height="24" alt="Xiaomi Watch 5"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/android-watch-reader?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=wristtale_repo&amp;utm_content=en_brand_strip" title="OPPO Watch"><img src="assets/brands/oppo.png" height="15" alt="OPPO Watch"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/wear-os-reader?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=wristtale_repo&amp;utm_content=en_brand_strip" title="Wear OS"><img src="assets/brands/wearos.svg" height="24" alt="Wear OS"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/huawei-watch-reader?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=wristtale_repo&amp;utm_content=en_brand_strip" title="HUAWEI HarmonyOS"><img src="assets/brands/huawei.svg" height="24" alt="HUAWEI HarmonyOS"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/android-watch-reader?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=wristtale_repo&amp;utm_content=en_brand_strip" title="Android Watches"><img src="assets/brands/android.svg" height="20" alt="Android Watches"></a>
 </p>
 
 <p align="center">
-  <a href="https://wristtale.com/en">Website</a> ·
+  <a href="https://wristtale.com/en?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=wristtale_repo&amp;utm_content=en_top_nav">Website</a> ·
   <a href="#supported-watches-and-compatibility">Compatibility</a> ·
   <a href="#download-and-install">Download</a> ·
   <a href="#real-device-demos-and-screenshots">Real-Device Demos</a> ·
-  <a href="https://wristtale.com/en/guide">Guide</a> ·
+  <a href="https://wristtale.com/en/guide?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=wristtale_repo&amp;utm_content=en_top_nav">Guide</a> ·
   <a href="README.zh-CN.md">简体中文</a>
 </p>
 
@@ -42,16 +42,16 @@ WristTale is a multi-platform offline e-book reader for smartwatches. Import **D
 
 ## Supported watches and compatibility
 
-See the full model-by-model list on the official [Device Compatibility Table](https://wristtale.com/en/compatibility).
+See the full model-by-model list on the official [Device Compatibility Table](https://wristtale.com/en/compatibility?utm_source=github&utm_medium=readme&utm_campaign=wristtale_repo&utm_content=en_compatibility).
 
 | Watch platform | Tested devices & scope | Google Play required? | Phone app & transfer route | Guide |
 | --- | --- | --- | --- | --- |
-| **Android watches (local install, no GMS)** | **Physically tested on China-market Xiaomi Watch 5 (`M2501W1`, Xiaomi HyperOS / Android 14)**; also supports other open Android 11+ smartwatches with wireless debugging (e.g., compatible OPPO Watch models) | **No (works without GMS)** | Xiaomi / OPPO / vivo / HONOR App Store edition, China APK (Android 12+), or compatible iPhone build; phone-guided wireless install (no computer), local Bluetooth / Wi-Fi transfer | [Android watch guide](https://wristtale.com/en/android-watch-reader) · [Xiaomi Watch 5 walkthrough (ZH)](https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5) |
-| **Wear OS (Google Play edition)** | Wear OS watches listed as compatible in Google Play (now live; Galaxy Watch & Pixel Watch await model-specific hands-on tests) | Yes (required on both phone and watch) | Paired Android phone (Google Play edition) system transfer | [Wear OS guide](https://wristtale.com/en/wear-os-reader) |
-| **Apple Watch** | watchOS 10+ basic reading, watchOS 11+ auto-scroll (tested on Series 7) | N/A | Paired iPhone (bundled in App Store build), Bluetooth or 6-digit network transfer | [Apple Watch guide](https://wristtale.com/en/apple-watch-reader) |
-| **Garmin watches / Edge bike computers** | Compatible Connect IQ models (tested on Forerunner 255 / 570 / 965 / 970, Venu X1, Instinct 3 Solar, Edge) | No | iPhone / Android via Garmin Connect Mobile or network relay; HarmonyOS phone via dedicated companion | [Garmin TXT reader](https://wristtale.com/en/garmin-txt-reader) |
-| **Amazfit (Zepp OS)** | Zepp OS 3.7+ (tested on Amazfit Balance 1st gen, T-Rex 3 Pro) | No | iPhone / Android (China store or APK), Zepp App Store watch app, 4-digit local Wi-Fi / Bluetooth transfer | [Amazfit guide](https://wristtale.com/en/blog/read-txt-books-on-amazfit-watch) |
-| **Huawei HarmonyOS smartwatches** | HarmonyOS 5.0+ (tested on HUAWEI WATCH 5; GT 5 sport watch edition pending AppGallery review) | No | HarmonyOS phone (AppGallery), system-paired transfer | [Huawei watch guide](https://wristtale.com/en/huawei-watch-reader) |
+| **Android watches (local install, no GMS)** | **Physically tested on China-market Xiaomi Watch 5 (`M2501W1`, Xiaomi HyperOS / Android 14)**; also supports other open Android 11+ smartwatches with wireless debugging (e.g., compatible OPPO Watch models) | **No (works without GMS)** | Xiaomi / OPPO / vivo / HONOR App Store edition, China APK (Android 12+), or compatible iPhone build; phone-guided wireless install (no computer), local Bluetooth / Wi-Fi transfer | [Android watch guide](https://wristtale.com/en/android-watch-reader?utm_source=github&utm_medium=readme&utm_campaign=wristtale_repo&utm_content=en_compatibility) · [Xiaomi Watch 5 walkthrough (ZH)](https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5?utm_source=github&utm_medium=readme&utm_campaign=wristtale_repo&utm_content=en_compatibility) |
+| **Wear OS (Google Play edition)** | Wear OS watches listed as compatible in Google Play (now live; Galaxy Watch & Pixel Watch await model-specific hands-on tests) | Yes (required on both phone and watch) | Paired Android phone (Google Play edition) system transfer | [Wear OS guide](https://wristtale.com/en/wear-os-reader?utm_source=github&utm_medium=readme&utm_campaign=wristtale_repo&utm_content=en_compatibility) |
+| **Apple Watch** | watchOS 10+ basic reading, watchOS 11+ auto-scroll (tested on Series 7) | N/A | Paired iPhone (bundled in App Store build), Bluetooth or 6-digit network transfer | [Apple Watch guide](https://wristtale.com/en/apple-watch-reader?utm_source=github&utm_medium=readme&utm_campaign=wristtale_repo&utm_content=en_compatibility) |
+| **Garmin watches / Edge bike computers** | Compatible Connect IQ models (tested on Forerunner 255 / 570 / 965 / 970, Venu X1, Instinct 3 Solar, Edge) | No | iPhone / Android via Garmin Connect Mobile or network relay; HarmonyOS phone via dedicated companion | [Garmin TXT reader](https://wristtale.com/en/garmin-txt-reader?utm_source=github&utm_medium=readme&utm_campaign=wristtale_repo&utm_content=en_compatibility) |
+| **Amazfit (Zepp OS)** | Zepp OS 3.7+ (tested on Amazfit Balance 1st gen, T-Rex 3 Pro) | No | iPhone / Android (China store or APK), Zepp App Store watch app, 4-digit local Wi-Fi / Bluetooth transfer | [Amazfit guide](https://wristtale.com/en/blog/read-txt-books-on-amazfit-watch?utm_source=github&utm_medium=readme&utm_campaign=wristtale_repo&utm_content=en_compatibility) |
+| **Huawei HarmonyOS smartwatches** | HarmonyOS 5.0+ (tested on HUAWEI WATCH 5; GT 5 sport watch edition pending AppGallery review) | No | HarmonyOS phone (AppGallery), system-paired transfer | [Huawei watch guide](https://wristtale.com/en/huawei-watch-reader?utm_source=github&utm_medium=readme&utm_campaign=wristtale_repo&utm_content=en_compatibility) |
 
 > **Important note on Xiaomi Watch 5 & China-market Android watches:** The China-market **Xiaomi Watch 5 (`M2501W1`, Xiaomi HyperOS, no Google Play Services)** is **officially supported and physically tested**. It uses WristTale's standalone **local-installation route**, which does not require Google Play Services and is independent from the Wear OS Google Play edition. Wireless debugging can be disabled right after installation. This route applies to open Android 11+ smartwatches (such as compatible OPPO Watch models) and does not apply to REDMI Watch 5, Xiaomi Watch S series, vivo BlueOS watches, or Xiaomi bands.
 
@@ -67,7 +67,7 @@ In mainland China, Android users can now search **`WristTale`** directly on the 
 | <img src="assets/brands/oppo.png" height="13" alt="OPPO"> **OPPO Software Store (CN)** | Search `WristTale` in OPPO / OnePlus / realme App Market | Official mainland China edition (supports Garmin, Amazfit, and no-GMS Android watches). |
 | <img src="assets/brands/vivo.png" height="14" alt="vivo"> **vivo App Store (CN)** | Search `WristTale` in vivo / iQOO App Store | Official mainland China edition (supports Garmin, Amazfit, and no-GMS Android watches). |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/honor-dark.png"><img src="assets/brands/honor.png" height="12" alt="HONOR"></picture> **HONOR App Market (CN)** | Search `WristTale` in HONOR App Market | Official mainland China edition for HONOR phones (supports Garmin, Amazfit, and no-GMS Android watches). |
-| <img src="assets/brands/android.svg" height="14" alt="Android"> **Direct China APK** | [Official APK](https://li2niu.com/wristtale) · [China download page](https://wristtale.com/zh/download) | Direct download for any Android phone in mainland China. |
+| <img src="assets/brands/android.svg" height="14" alt="Android"> **Direct China APK** | [Official APK](https://li2niu.com/wristtale) · [China download page](https://wristtale.com/zh/download?utm_source=github&utm_medium=readme&utm_campaign=wristtale_repo&utm_content=en_download_table) | Direct download for any Android phone in mainland China. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/garmin-dark.svg"><img src="assets/brands/garmin.svg" height="12" alt="Garmin"></picture> **Garmin / Edge** | [Connect IQ](https://apps.garmin.com/apps/46b0b8a9-15c2-49a4-83ac-51f9e694111d) · [China Connect IQ](https://apps.garmin.cn/apps/46b0b8a9-15c2-49a4-83ac-51f9e694111d) | Install WristTale on the Garmin device and pair via Garmin Connect Mobile. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/zepp-dark.svg"><img src="assets/brands/zepp.svg" height="11" alt="Zepp"></picture> **Amazfit (Zepp OS)** | Search `WristTale` in Zepp App Store | Install on the watch and pair with a 4-digit code from the phone app. |
 | <img src="assets/brands/huawei.svg" height="15" alt="Huawei"> **Huawei HarmonyOS** | [Huawei AppGallery](https://appgallery.huawei.com/appdetail?id=com.niulasong.wristtale&channelId=SHARE&source=appshare) | Native HarmonyOS 5.0+ edition (tested on HUAWEI WATCH 5). |
@@ -86,7 +86,7 @@ Manage multi-format books, choose target watches, pick chapters, or drop files f
 
 ### Xiaomi Watch 5 (Xiaomi HyperOS, no GMS) & Android watches
 
-Actual reader screens recorded on the China-market Xiaomi Watch 5 (`M2501W1`, Xiaomi HyperOS, no Google Play Services). See the [Android watch installation guide](https://wristtale.com/en/android-watch-reader) or [Xiaomi Watch 5 walkthrough (ZH)](https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5).
+Actual reader screens recorded on the China-market Xiaomi Watch 5 (`M2501W1`, Xiaomi HyperOS, no Google Play Services). See the [Android watch installation guide](https://wristtale.com/en/android-watch-reader?utm_source=github&utm_medium=readme&utm_campaign=wristtale_repo&utm_content=en_demos) or [Xiaomi Watch 5 walkthrough (ZH)](https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5?utm_source=github&utm_medium=readme&utm_campaign=wristtale_repo&utm_content=en_demos).
 
 | Library | Chapters | Reading |
 | :---: | :---: | :---: |
@@ -140,7 +140,7 @@ Round MIP & AMOLED displays, rectangular Venu X1, Instinct 3 Solar circular wind
 
 ## More
 
-[Website](https://wristtale.com/en) · [Compatibility](https://wristtale.com/en/compatibility) · [Guide](https://wristtale.com/en/guide) · [Changelog](https://wristtale.com/en/changelog) · [Support](https://wristtale.com/en/support)
+[Website](https://wristtale.com/en?utm_source=github&utm_medium=readme&utm_campaign=wristtale_repo&utm_content=en_footer) · [Compatibility](https://wristtale.com/en/compatibility?utm_source=github&utm_medium=readme&utm_campaign=wristtale_repo&utm_content=en_footer) · [Guide](https://wristtale.com/en/guide?utm_source=github&utm_medium=readme&utm_campaign=wristtale_repo&utm_content=en_footer) · [Changelog](https://wristtale.com/en/changelog?utm_source=github&utm_medium=readme&utm_campaign=wristtale_repo&utm_content=en_footer) · [Support](https://wristtale.com/en/support?utm_source=github&utm_medium=readme&utm_campaign=wristtale_repo&utm_content=en_footer)
 
 Contact: <support@wristtale.com>
 
