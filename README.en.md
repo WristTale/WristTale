@@ -7,8 +7,18 @@
 <p align="center">Bring your phone's book library to your wrist.</p>
 
 <p align="center">
+  <a href="https://wristtale.com/en/apple-watch-reader" title="Apple Watch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/apple-dark.svg"><img src="assets/brands/apple.svg" height="24" alt="Apple Watch"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/garmin-txt-reader" title="Garmin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/garmin-dark.svg"><img src="assets/brands/garmin.svg" height="18" alt="Garmin"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/blog/read-txt-books-on-amazfit-watch" title="Amazfit / Zepp OS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/zepp-dark.svg"><img src="assets/brands/zepp.svg" height="14" alt="Amazfit Zepp OS"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5" title="Xiaomi Watch 5"><img src="assets/brands/xiaomi.png" height="24" alt="Xiaomi Watch 5"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/android-watch-reader" title="OPPO Watch"><img src="assets/brands/oppo.png" height="15" alt="OPPO Watch"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/wear-os-reader" title="Wear OS"><img src="assets/brands/wearos.svg" height="24" alt="Wear OS"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/huawei-watch-reader" title="HUAWEI HarmonyOS"><img src="assets/brands/huawei.svg" height="24" alt="HUAWEI HarmonyOS"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/en/android-watch-reader" title="Android Watches"><img src="assets/brands/android.svg" height="20" alt="Android Watches"></a>
+</p>
+
+<p align="center">
   <a href="https://wristtale.com/en">Website</a> ·
-  <a href="#supported-watch-brands-and-platforms">Watch Brands</a> ·
   <a href="#supported-watches-and-compatibility">Compatibility</a> ·
   <a href="#download-and-install">Download</a> ·
   <a href="#real-device-demos-and-screenshots">Real-Device Demos</a> ·
@@ -21,72 +31,6 @@
 </p>
 
 WristTale is a multi-platform offline e-book reader for smartwatches. Import **DRM-free EPUB, Kindle (MOBI/AZW/AZW3), text-layer PDF, Word (DOCX), FB2, HTML, TXT, and Markdown** directly on iPhone (1.1.9+) and Android (Google Play 1.1.15+ / Xiaomi, OPPO, vivo App Stores & China APK; TXT on HarmonyOS), preview and select chapters, then transfer them to compatible **Apple Watch, Garmin watches and Edge bike computers, Amazfit (Zepp OS), Wear OS, locally installed Android watches without Google Play Services (tested on China-market Xiaomi Watch 5 running Xiaomi HyperOS; compatible with open Android 11+ watches such as OPPO Watch), and Huawei HarmonyOS smartwatches**. Once saved on the watch, books are available completely offline.
-
-## Supported watch brands and platforms
-
-<table>
-  <tr>
-    <td align="center" width="12.5%">
-      <a href="https://wristtale.com/en/apple-watch-reader">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/brands/apple-dark.svg">
-          <img src="assets/brands/apple.svg" height="30" alt="Apple Watch">
-        </picture>
-        <br><sub><b>Apple Watch</b><br>watchOS 10+</sub>
-      </a>
-    </td>
-    <td align="center" width="12.5%">
-      <a href="https://wristtale.com/en/garmin-txt-reader">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/brands/garmin-dark.svg">
-          <img src="assets/brands/garmin.svg" height="22" alt="Garmin">
-        </picture>
-        <br><sub><b>Garmin</b><br>Connect IQ</sub>
-      </a>
-    </td>
-    <td align="center" width="12.5%">
-      <a href="https://wristtale.com/en/blog/read-txt-books-on-amazfit-watch">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/brands/zepp-dark.svg">
-          <img src="assets/brands/zepp.svg" height="18" alt="Amazfit Zepp OS">
-        </picture>
-        <br><sub><b>Amazfit</b><br>Zepp OS 3.7+</sub>
-      </a>
-    </td>
-    <td align="center" width="12.5%">
-      <a href="https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5">
-        <img src="assets/brands/xiaomi.png" height="30" alt="Xiaomi Watch 5">
-        <br><sub><b>Xiaomi Watch 5</b><br>HyperOS / no GMS</sub>
-      </a>
-    </td>
-    <td align="center" width="12.5%">
-      <a href="https://wristtale.com/en/android-watch-reader">
-        <img src="assets/brands/oppo.png" height="18" alt="OPPO Watch">
-        <br><sub><b>OPPO Watch</b><br>Android 11+ local</sub>
-      </a>
-    </td>
-    <td align="center" width="12.5%">
-      <a href="https://wristtale.com/en/wear-os-reader">
-        <img src="assets/brands/wearos.svg" height="30" alt="Wear OS by Google">
-        <br><sub><b>Wear OS</b><br>Google Play</sub>
-      </a>
-    </td>
-    <td align="center" width="12.5%">
-      <a href="https://wristtale.com/en/huawei-watch-reader">
-        <img src="assets/brands/huawei.svg" height="28" alt="HUAWEI HarmonyOS">
-        <br><sub><b>HUAWEI</b><br>HarmonyOS 5.0+</sub>
-      </a>
-    </td>
-    <td align="center" width="12.5%">
-      <a href="https://wristtale.com/en/android-watch-reader">
-        <img src="assets/brands/android.svg" height="24" alt="Open Android watches">
-        <br><sub><b>Android Watches</b><br>Local wireless</sub>
-      </a>
-    </td>
-  </tr>
-</table>
-
-> Brand marks identify supported watch ecosystems and app stores only and do not imply compatibility across every model from a brand. See the model-by-model [Device Compatibility Table](https://wristtale.com/en/compatibility) and [assets/brands/README.md](assets/brands/README.md).
 
 ## Features
 

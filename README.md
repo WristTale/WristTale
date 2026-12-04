@@ -7,8 +7,18 @@
 <p align="center">把手机里的书，带到手腕上。</p>
 
 <p align="center">
+  <a href="https://wristtale.com/zh/apple-watch-reader" title="Apple Watch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/apple-dark.svg"><img src="assets/brands/apple.svg" height="24" alt="Apple Watch"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/zh/garmin-txt-reader" title="Garmin 佳明"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/garmin-dark.svg"><img src="assets/brands/garmin.svg" height="18" alt="Garmin 佳明"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/zh/blog/read-txt-books-on-amazfit-watch" title="华米 Amazfit / Zepp OS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brands/zepp-dark.svg"><img src="assets/brands/zepp.svg" height="14" alt="华米 Amazfit Zepp OS"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5" title="小米 Watch 5"><img src="assets/brands/xiaomi.png" height="24" alt="小米 Watch 5"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/zh/android-watch-reader" title="OPPO Watch"><img src="assets/brands/oppo.png" height="15" alt="OPPO Watch"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/zh/wear-os-reader" title="Wear OS"><img src="assets/brands/wearos.svg" height="24" alt="Wear OS"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/zh/huawei-watch-reader" title="华为鸿蒙手表"><img src="assets/brands/huawei.svg" height="24" alt="华为鸿蒙手表"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wristtale.com/zh/android-watch-reader" title="兼容安卓手表"><img src="assets/brands/android.svg" height="20" alt="兼容安卓手表"></a>
+</p>
+
+<p align="center">
   <a href="https://wristtale.com/zh">官网</a> ·
-  <a href="#支持手表品牌一览">支持品牌</a> ·
   <a href="#支持手表与兼容表">兼容表</a> ·
   <a href="#下载与安装">下载与安装</a> ·
   <a href="#真机实拍与应用截图">真机实拍</a> ·
@@ -21,72 +31,6 @@
 </p>
 
 WristTale 是一款跨平台的智能手表离线电子书阅读器。在手机上本机直接导入 **EPUB（无 DRM）、Kindle（MOBI/AZW/AZW3）、文本型 PDF、Word（DOCX）、FB2、HTML、TXT 与 Markdown** 等 8 类格式（鸿蒙端支持 TXT），自动识别并预览章节，再发送到兼容的 **Apple Watch、Garmin 手表与 Edge 码表、华米（Amazfit / Zepp OS）、Wear OS、国行小米 Watch 5（澎湃 OS）与 OPPO Watch 等无 Google Play 的兼容安卓手表，以及华为鸿蒙手表**。书籍确认保存到手表后，即可全程离线阅读。
-
-## 支持手表品牌一览
-
-<table>
-  <tr>
-    <td align="center" width="12.5%">
-      <a href="https://wristtale.com/zh/apple-watch-reader">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/brands/apple-dark.svg">
-          <img src="assets/brands/apple.svg" height="30" alt="Apple Watch">
-        </picture>
-        <br><sub><b>Apple Watch</b><br>watchOS 10+</sub>
-      </a>
-    </td>
-    <td align="center" width="12.5%">
-      <a href="https://wristtale.com/zh/garmin-txt-reader">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/brands/garmin-dark.svg">
-          <img src="assets/brands/garmin.svg" height="22" alt="Garmin 佳明">
-        </picture>
-        <br><sub><b>Garmin 佳明</b><br>Connect IQ</sub>
-      </a>
-    </td>
-    <td align="center" width="12.5%">
-      <a href="https://wristtale.com/zh/blog/read-txt-books-on-amazfit-watch">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/brands/zepp-dark.svg">
-          <img src="assets/brands/zepp.svg" height="18" alt="华米 Amazfit Zepp OS">
-        </picture>
-        <br><sub><b>华米 Amazfit</b><br>Zepp OS 3.7+</sub>
-      </a>
-    </td>
-    <td align="center" width="12.5%">
-      <a href="https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5">
-        <img src="assets/brands/xiaomi.png" height="30" alt="小米 Watch 5 澎湃 OS">
-        <br><sub><b>小米 Watch 5</b><br>澎湃 OS / 无 GMS</sub>
-      </a>
-    </td>
-    <td align="center" width="12.5%">
-      <a href="https://wristtale.com/zh/android-watch-reader">
-        <img src="assets/brands/oppo.png" height="18" alt="OPPO Watch 兼容安卓手表">
-        <br><sub><b>OPPO Watch</b><br>兼容安卓 11+</sub>
-      </a>
-    </td>
-    <td align="center" width="12.5%">
-      <a href="https://wristtale.com/zh/wear-os-reader">
-        <img src="assets/brands/wearos.svg" height="30" alt="Wear OS by Google">
-        <br><sub><b>Wear OS</b><br>Google Play</sub>
-      </a>
-    </td>
-    <td align="center" width="12.5%">
-      <a href="https://wristtale.com/zh/huawei-watch-reader">
-        <img src="assets/brands/huawei.svg" height="28" alt="华为鸿蒙手表">
-        <br><sub><b>华为鸿蒙表</b><br>HarmonyOS 5.0+</sub>
-      </a>
-    </td>
-    <td align="center" width="12.5%">
-      <a href="https://wristtale.com/zh/android-watch-reader">
-        <img src="assets/brands/android.svg" height="24" alt="其他兼容安卓手表">
-        <br><sub><b>开放安卓手表</b><br>本地无线安装</sub>
-      </a>
-    </td>
-  </tr>
-</table>
-
-> 品牌标识仅用于识别对应手表平台与商店渠道，不代表该品牌全部型号均已逐一实测；具体实测型号与系统边界请见下方兼容表与官网[设备兼容表](https://wristtale.com/zh/compatibility)（图标来源与声明见 [assets/brands/README.md](assets/brands/README.md)）。
 
 ## 特色
 
