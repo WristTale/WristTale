@@ -49,7 +49,7 @@ WristTale 是一款跨平台的智能手表离线电子书阅读器。在手机�
 | **国产安卓全智能手表（本地安装）** | **已实测国行小米 Watch 5（M2501W1，小米澎湃 OS / Xiaomi HyperOS，Android 14）**；同样面向 OPPO Watch 等支持 Android 11+ 与系统无线调试的兼容安卓手表 | **不需要（无 GMS 可用）** | 小米 / OPPO / vivo 应用商店版、官网国内 APK（Android 12+）或 iPhone 版；手机引导无线安装（无需电脑），日常本地蓝牙 / Wi-Fi 传书 | [安卓手表阅读器](https://wristtale.com/zh/android-watch-reader) · [小米 Watch 5 实测教程](https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5) |
 | **Wear OS 手表（Google Play 版）** | 支持 Google Play 的 Wear OS 手表（已上线；Galaxy Watch / Pixel Watch 待逐型号实测） | 需要（手机与手表两端均需可用） | 配对的 Android 手机（Google Play 版）系统配对传书 | [Wear OS 指南](https://wristtale.com/zh/wear-os-reader) |
 | **Apple Watch** | watchOS 10+ 基础阅读，watchOS 11+ 自动滚动（已实测 Series 7） | 不适用 | 配对的 iPhone（App Store 同包提供），蓝牙 / 6 位码网络传书 | [Apple Watch 指南](https://wristtale.com/zh/apple-watch-reader) |
-| **Garmin 佳明手表 / Edge 码表** | Connect IQ 兼容设备（已实测 Forerunner 255 / 965 / 970、Venu X1、Instinct 3 Solar、Edge 等） | 不需要 | iPhone / Android（经 Garmin Connect Mobile 或网络中继）；鸿蒙手机使用专用配套版 | [Garmin TXT 阅读器](https://wristtale.com/zh/garmin-txt-reader) |
+| **Garmin 佳明手表 / Edge 码表** | Connect IQ 兼容设备（已实测 Forerunner 255 / 570 / 965 / 970、Venu X1、Instinct 3 Solar、Edge 等） | 不需要 | iPhone / Android（经 Garmin Connect Mobile 或网络中继）；鸿蒙手机使用专用配套版 | [Garmin TXT 阅读器](https://wristtale.com/zh/garmin-txt-reader) |
 | **华米 Amazfit（Zepp OS）** | Zepp OS 3.7+（已实测 Amazfit Balance 一代、T-Rex 3 Pro） | 不需要 | iPhone / Android（国内商店版或 APK），Zepp 应用商店安装，4 位码直连 Wi-Fi / 蓝牙传书 | [华米手表实测教程](https://wristtale.com/zh/blog/read-txt-books-on-amazfit-watch) |
 | **华为鸿蒙手表** | HarmonyOS 5.0+（已实测华为 WATCH 5；运动表 GT 5 轻量版已提交应用市场审核） | 不需要 | 鸿蒙手机（AppGallery），系统配对传书 | [华为手表阅读器](https://wristtale.com/zh/huawei-watch-reader) |
 
@@ -107,9 +107,9 @@ WristTale 是一款跨平台的智能手表离线电子书阅读器。在手机�
 
 已在 **Amazfit Balance 一代**与 **Amazfit T-Rex 3 Pro（48 mm）** 实测，支持四位码配对、Wi-Fi/蓝牙传书、书库与自动翻页。
 
-| Amazfit Balance 中文实拍 | Amazfit T-Rex 3 Pro 实拍 | 手表书库 | 英文阅读与进度 |
+| Amazfit Balance 中文实拍 | Amazfit T-Rex 3 Pro 中文实拍 | 手表书库 | 英文阅读与进度 |
 | :---: | :---: | :---: | :---: |
-| [<img src="assets/amazfit/balance-zh.webp" width="220" alt="华米 Amazfit Balance 中文阅读实拍">](assets/amazfit/balance-zh.webp) | [<img src="assets/amazfit/trex-3-pro.webp" width="220" alt="华米 Amazfit T-Rex 3 Pro 阅读实拍">](assets/amazfit/trex-3-pro.webp) | [<img src="assets/amazfit/balance-library.webp" width="180" alt="华米手表 WristTale 书库界面">](assets/amazfit/balance-library.webp) | [<img src="assets/amazfit/balance-progress-en.webp" width="180" alt="华米手表阅读进度界面">](assets/amazfit/balance-progress-en.webp) |
+| [<img src="assets/amazfit/balance-zh.webp" width="220" alt="华米 Amazfit Balance 中文阅读实拍">](assets/amazfit/balance-zh.webp) | [<img src="assets/amazfit/trex-3-pro-zh.webp" width="190" alt="华米 Amazfit T-Rex 3 Pro 中文手持真机实拍">](assets/amazfit/trex-3-pro-zh.webp) | [<img src="assets/amazfit/balance-library.webp" width="180" alt="华米手表 WristTale 书库界面">](assets/amazfit/balance-library.webp) | [<img src="assets/amazfit/balance-progress-en.webp" width="180" alt="华米手表阅读进度界面">](assets/amazfit/balance-progress-en.webp) |
 
 ### 华为鸿蒙手表真机实拍
 
@@ -123,9 +123,9 @@ WristTale 是一款跨平台的智能手表离线电子书阅读器。在手机�
 
 覆盖圆屏、方屏、半反屏（MIP）、AMOLED、Instinct 3 Solar 圆窗机型与 Edge 码表横竖屏。
 
-| Forerunner 255 实拍 | Forerunner 965 实拍 | Venu X1 方屏实拍 | 圆屏阅读界面 |
+| Forerunner 570 戴腕实拍 | Forerunner 255 实拍 | Forerunner 965 实拍 | Venu X1 方屏实拍 |
 | :---: | :---: | :---: | :---: |
-| [<img src="assets/garmin/forerunner-255.webp" width="195" alt="Garmin Forerunner 255 真机阅读实拍">](assets/garmin/forerunner-255.webp) | [<img src="assets/garmin/forerunner-965.webp" width="195" alt="Garmin Forerunner 965 真机阅读实拍">](assets/garmin/forerunner-965.webp) | [<img src="assets/garmin/venu-x1.webp" width="195" alt="Garmin Venu X1 方屏真机阅读实拍">](assets/garmin/venu-x1.webp) | [<img src="assets/garmin/reading.webp" width="195" alt="WristTale Garmin 圆屏阅读截图">](assets/garmin/reading.webp) |
+| [<img src="assets/garmin/forerunner-570.webp" width="195" alt="Garmin Forerunner 570 中文戴腕阅读实拍">](assets/garmin/forerunner-570.webp) | [<img src="assets/garmin/forerunner-255.webp" width="195" alt="Garmin Forerunner 255 真机阅读实拍">](assets/garmin/forerunner-255.webp) | [<img src="assets/garmin/forerunner-965.webp" width="195" alt="Garmin Forerunner 965 真机阅读实拍">](assets/garmin/forerunner-965.webp) | [<img src="assets/garmin/venu-x1.webp" width="195" alt="Garmin Venu X1 方屏真机阅读实拍">](assets/garmin/venu-x1.webp) |
 
 **Instinct 3 Solar 圆窗适配**（支持“更多文本”与“清晰展示”两种显示模式）：
 

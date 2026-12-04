@@ -49,7 +49,7 @@ See the full model-by-model list on the official [Device Compatibility Table](ht
 | **Android watches (local install, no GMS)** | **Physically tested on China-market Xiaomi Watch 5 (`M2501W1`, Xiaomi HyperOS / Android 14)**; also supports other open Android 11+ smartwatches with wireless debugging (e.g., compatible OPPO Watch models) | **No (works without GMS)** | Xiaomi / OPPO / vivo App Store edition, China APK (Android 12+), or compatible iPhone build; phone-guided wireless install (no computer), local Bluetooth / Wi-Fi transfer | [Android watch guide](https://wristtale.com/en/android-watch-reader) · [Xiaomi Watch 5 walkthrough (ZH)](https://wristtale.com/zh/blog/read-books-on-xiaomi-watch-5) |
 | **Wear OS (Google Play edition)** | Wear OS watches listed as compatible in Google Play (now live; Galaxy Watch & Pixel Watch await model-specific hands-on tests) | Yes (required on both phone and watch) | Paired Android phone (Google Play edition) system transfer | [Wear OS guide](https://wristtale.com/en/wear-os-reader) |
 | **Apple Watch** | watchOS 10+ basic reading, watchOS 11+ auto-scroll (tested on Series 7) | N/A | Paired iPhone (bundled in App Store build), Bluetooth or 6-digit network transfer | [Apple Watch guide](https://wristtale.com/en/apple-watch-reader) |
-| **Garmin watches / Edge bike computers** | Compatible Connect IQ models (tested on Forerunner 255 / 965 / 970, Venu X1, Instinct 3 Solar, Edge) | No | iPhone / Android via Garmin Connect Mobile or network relay; HarmonyOS phone via dedicated companion | [Garmin TXT reader](https://wristtale.com/en/garmin-txt-reader) |
+| **Garmin watches / Edge bike computers** | Compatible Connect IQ models (tested on Forerunner 255 / 570 / 965 / 970, Venu X1, Instinct 3 Solar, Edge) | No | iPhone / Android via Garmin Connect Mobile or network relay; HarmonyOS phone via dedicated companion | [Garmin TXT reader](https://wristtale.com/en/garmin-txt-reader) |
 | **Amazfit (Zepp OS)** | Zepp OS 3.7+ (tested on Amazfit Balance 1st gen, T-Rex 3 Pro) | No | iPhone / Android (China store or APK), Zepp App Store watch app, 4-digit local Wi-Fi / Bluetooth transfer | [Amazfit guide](https://wristtale.com/en/blog/read-txt-books-on-amazfit-watch) |
 | **Huawei HarmonyOS smartwatches** | HarmonyOS 5.0+ (tested on HUAWEI WATCH 5; GT 5 sport watch edition pending AppGallery review) | No | HarmonyOS phone (AppGallery), system-paired transfer | [Huawei watch guide](https://wristtale.com/en/huawei-watch-reader) |
 
@@ -107,9 +107,9 @@ Offline reading, per-chapter progress, bookmarks, auto-scroll, and Live Activiti
 
 Tested on **Amazfit Balance (1st gen)** and **Amazfit T-Rex 3 Pro (48 mm)** with 4-digit pairing, Wi-Fi/BLE transfer, and per-book progress.
 
-| Amazfit Balance (EN) | Amazfit T-Rex 3 Pro | Watch library | Reading progress |
+| Amazfit Balance (EN) | Amazfit T-Rex 3 Pro (EN handheld) | Watch library | Reading progress |
 | :---: | :---: | :---: | :---: |
-| [<img src="assets/amazfit/balance-en.webp" width="220" alt="Amazfit Balance real hardware reading photo">](assets/amazfit/balance-en.webp) | [<img src="assets/amazfit/trex-3-pro.webp" width="220" alt="Amazfit T-Rex 3 Pro real hardware reading photo">](assets/amazfit/trex-3-pro.webp) | [<img src="assets/amazfit/balance-library.webp" width="180" alt="Amazfit watch library in WristTale">](assets/amazfit/balance-library.webp) | [<img src="assets/amazfit/balance-progress-en.webp" width="180" alt="Amazfit reading progress screen">](assets/amazfit/balance-progress-en.webp) |
+| [<img src="assets/amazfit/balance-en.webp" width="220" alt="Amazfit Balance real hardware reading photo">](assets/amazfit/balance-en.webp) | [<img src="assets/amazfit/trex-3-pro-en.webp" width="195" alt="Amazfit T-Rex 3 Pro real handheld English reading photo">](assets/amazfit/trex-3-pro-en.webp) | [<img src="assets/amazfit/balance-library.webp" width="180" alt="Amazfit watch library in WristTale">](assets/amazfit/balance-library.webp) | [<img src="assets/amazfit/balance-progress-en.webp" width="180" alt="Amazfit reading progress screen">](assets/amazfit/balance-progress-en.webp) |
 
 ### Huawei HarmonyOS watches real hardware demos
 
@@ -123,9 +123,9 @@ Native HarmonyOS 5.0+ edition tested on **HUAWEI WATCH 5**; lightweight sport-wa
 
 Round MIP & AMOLED displays, rectangular Venu X1, Instinct 3 Solar circular window layouts, and Edge bike computer portrait/landscape modes.
 
-| Forerunner 255 | Forerunner 965 | Venu X1 | Round reading UI |
+| Forerunner 570 (on wrist) | Forerunner 255 | Forerunner 965 | Venu X1 |
 | :---: | :---: | :---: | :---: |
-| [<img src="assets/garmin/forerunner-255.webp" width="195" alt="Garmin Forerunner 255 real reading photo">](assets/garmin/forerunner-255.webp) | [<img src="assets/garmin/forerunner-965.webp" width="195" alt="Garmin Forerunner 965 real reading photo">](assets/garmin/forerunner-965.webp) | [<img src="assets/garmin/venu-x1.webp" width="195" alt="Garmin Venu X1 real reading photo">](assets/garmin/venu-x1.webp) | [<img src="assets/garmin/reading.webp" width="195" alt="WristTale Garmin reading UI">](assets/garmin/reading.webp) |
+| [<img src="assets/garmin/forerunner-570.webp" width="195" alt="Garmin Forerunner 570 real wrist reading photo">](assets/garmin/forerunner-570.webp) | [<img src="assets/garmin/forerunner-255.webp" width="195" alt="Garmin Forerunner 255 real reading photo">](assets/garmin/forerunner-255.webp) | [<img src="assets/garmin/forerunner-965.webp" width="195" alt="Garmin Forerunner 965 real reading photo">](assets/garmin/forerunner-965.webp) | [<img src="assets/garmin/venu-x1.webp" width="195" alt="Garmin Venu X1 real reading photo">](assets/garmin/venu-x1.webp) |
 
 **Instinct 3 Solar circular window layout** (More text vs. Clear display):
 
