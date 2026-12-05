@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/showcase/hero-four-watches-zh.webp" width="760" alt="WristTale 多品牌手表离线阅读真机展示：Garmin、国行小米 Watch 5、华为 WATCH 5、Apple Watch">
+  <img src="assets/showcase/hero-five-watches.webp" width="840" alt="WristTale 手机书架与五品牌手表离线阅读展示：Garmin 佳明、Apple Watch、华米 Amazfit、Android / Wear OS、华为 HarmonyOS">
 </p>
 
 WristTale 是一款跨平台的智能手表离线电子书阅读器。在手机上本机直接导入 **EPUB（无 DRM）、Kindle（MOBI/AZW/AZW3）、文本型 PDF、Word（DOCX）、FB2、HTML、TXT 与 Markdown** 等 8 类格式（鸿蒙端支持 TXT），自动识别并预览章节，再发送到兼容的 **Apple Watch、Garmin 手表与 Edge 码表、华米（Amazfit / Zepp OS）、Wear OS、国行小米 Watch 5（澎湃 OS）与 OPPO Watch 等无 Google Play 的兼容安卓手表，以及华为鸿蒙手表**。书籍确认保存到手表后，即可全程离线阅读。

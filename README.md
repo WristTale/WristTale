@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/showcase/hero-four-watches-en.webp" width="760" alt="WristTale offline reading on four smartwatches: Garmin, Xiaomi Watch 5, HUAWEI WATCH 5, and Apple Watch">
+  <img src="assets/showcase/hero-five-watches.webp" width="840" alt="WristTale companion phone library and offline reading on five smartwatches: Garmin, Apple Watch, Amazfit (Zepp OS), Android / Wear OS, and Huawei HarmonyOS">
 </p>
 
 WristTale is a multi-platform offline e-book reader for smartwatches. Import **DRM-free EPUB, Kindle (MOBI/AZW/AZW3), text-layer PDF, Word (DOCX), FB2, HTML, TXT, and Markdown** directly on iPhone (1.1.9+) and Android (Google Play 1.1.15+ / Xiaomi, OPPO, vivo, HONOR App Stores & China APK; TXT on HarmonyOS), preview and select chapters, then transfer them to compatible **Apple Watch, Garmin watches and Edge bike computers, Amazfit (Zepp OS), Wear OS, locally installed Android watches without Google Play Services (tested on China-market Xiaomi Watch 5 running Xiaomi HyperOS; compatible with open Android 11+ watches such as OPPO Watch), and Huawei HarmonyOS smartwatches**. Once saved on the watch, books are available completely offline.
